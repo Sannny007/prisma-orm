@@ -1,0 +1,44 @@
+{
+  "name": "prisma-orm-learning",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Sequential Prisma 8 learning curriculum with a PostgreSQL and TypeScript project",
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch src/server.ts",
+    "build": "tsc",
+    "typecheck": "tsc --noEmit",
+    "start": "node dist/src/server.js",
+    "seed": "tsx src/seed.ts",
+    "prisma": "prisma",
+    "contract:emit": "prisma contract emit",
+    "db:init": "prisma db init",
+    "db:update": "prisma db update",
+    "db:verify": "prisma db verify",
+    "migration:plan": "prisma migration plan",
+    "migration:status": "prisma migration status",
+    "studio": "prisma studio"
+  },
+  "dependencies": {
+    "@prisma/orm-family-sql": "8.0.0-rc.28",
+    "@prisma/orm-framework": "8.0.0-rc.28",
+    "@prisma/orm-postgres": "8.0.0-rc.28",
+    "@prisma/orm-target-postgres": "8.0.0-rc.28",
+    "@prisma/orm-toolchain": "8.0.0-rc.28",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "pg": "^8.22.0",
+    "temporal-polyfill": "^1.0.9"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.6",
+    "@types/node": "^24.10.9",
+    "@types/pg": "^8.15.6",
+    "prisma": "8.0.0-rc.43",
+    "tsx": "^4.23.0",
+    "typescript": "^7.0.2"
+  },
+  "engines": {
+    "node": ">=22.18.0"
+  }
+}
